@@ -1,6 +1,6 @@
 # SPI Slave – UVM Verification
 
-SPI slave interface connected to a single-port RAM, verified with a full UVM environment (CSE321 Major Task).
+SPI slave interface connected to a single-port RAM, verified with a full UVM environment.
 
 ## Structure
 - **RTL:** `SPI_slave.sv`, `RAM.v`, `SPI_wrapper.v`
@@ -11,3 +11,7 @@ SPI slave interface connected to a single-port RAM, verified with a full UVM env
 ```
 vsim -do run4.do
 ```
+
+
+## Documentation
+- [`docs/SPI_Slave_UVM_Project_Overview.pdf`](docs/SPI_Slave_UVM_Project_Overview.pdf) – project overview: specification, block diagram and file guide
